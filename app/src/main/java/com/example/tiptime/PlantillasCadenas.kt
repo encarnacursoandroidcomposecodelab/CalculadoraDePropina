@@ -1,0 +1,10 @@
+package com.example.tiptime
+
+fun main() {
+    var offer: String = ""
+    val item = "Google Chromecast"
+    val discountPercentage: Int = 20
+    offer = "Sale - Up to $discountPercentage% discount on $item! Hurry up!"
+
+    println(offer)
+}
