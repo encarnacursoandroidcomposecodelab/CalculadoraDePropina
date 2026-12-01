@@ -1,8 +1,8 @@
-package com.example.tiptime
+package com.example.tiptime.cursoGoogleAndroidCompose
 
 
 
-fun main() {
+fun Ejercicio4() {
     val firstNumber = 10
     val secondNumber = 5
     val thirdNumber = 8
