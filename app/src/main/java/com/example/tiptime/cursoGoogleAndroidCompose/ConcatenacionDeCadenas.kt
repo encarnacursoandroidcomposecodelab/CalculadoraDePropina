@@ -1,6 +1,6 @@
-package com.example.tiptime
+package com.example.tiptime.cursoGoogleAndroidCompose
 
-fun main() {
+fun Ejercicio8() {
     val numberOfAdults = "20"
     val numberOfKids = "30"
     val total = numberOfAdults + numberOfKids

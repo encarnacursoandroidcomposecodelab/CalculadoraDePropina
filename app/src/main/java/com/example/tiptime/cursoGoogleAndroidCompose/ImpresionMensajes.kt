@@ -1,6 +1,6 @@
-package com.example.tiptime
+package com.example.tiptime.cursoGoogleAndroidCompose
 
-fun main() {
+fun Ejercicio5() {
     println("Use the val keyword when the value doesn't change.")
     println("Use the var keyword when the value can change.")
     println("When you define a function, you define the parameters that can be passed to it.")

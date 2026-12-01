@@ -1,6 +1,6 @@
-package com.example.tiptime
+package com.example.tiptime.cursoGoogleAndroidCompose
 
-fun main() {
+fun Ejercicio6() {
     val baseSalary = 5000
     val bonusAmount = 1000
     val totalSalary = "$baseSalary + $bonusAmount"

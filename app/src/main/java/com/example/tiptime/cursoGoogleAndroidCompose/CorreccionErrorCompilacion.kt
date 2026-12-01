@@ -1,5 +1,5 @@
-package com.example.tiptime
+package com.example.tiptime.cursoGoogleAndroidCompose
 
-fun main() {
+fun Ejercicio7() {
     println("New chat message from a friend")
 }

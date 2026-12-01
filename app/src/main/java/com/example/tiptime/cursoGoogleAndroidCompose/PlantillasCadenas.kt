@@ -1,6 +1,6 @@
-package com.example.tiptime
+package com.example.tiptime.cursoGoogleAndroidCompose
 
-fun main() {
+fun Ejercicio1() {
     var offer: String = ""
     val item = "Google Chromecast"
     val discountPercentage: Int = 20
